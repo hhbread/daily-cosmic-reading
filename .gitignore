@@ -1,0 +1,15 @@
+# Build artifacts
+dist/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local secrets & environment files (never commit)
+.env
+*.env
+secrets/
+*.key
+*.pem

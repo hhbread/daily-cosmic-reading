@@ -1,0 +1,62 @@
+[
+  {
+    "url": "https://science.nasa.gov/universe/stars/",
+    "title": "How Stars Are Born, Shine, and Evolve Across Cosmic Time",
+    "topic": "Astronomy",
+    "summary": "From dense molecular clouds to luminous giants and quiet remnants, stellar life cycles shape the chemistry of galaxies and the night sky above us. This primer walks through star formation, nuclear fusion, and the long arcs of evolution that give every seasonal constellation its unmistakable color and light."
+  },
+  {
+    "url": "https://science.nasa.gov/exoplanets/",
+    "title": "Exploring Distant Exoplanets Beyond Our Solar System",
+    "topic": "Space Science",
+    "summary": "Astronomers have cataloged thousands of planets orbiting distant stars, revealing scorching gas giants, dense rocky worlds, and temperate candidates across the Milky Way. This overview explains how space observatories detect subtle dips in starlight and decode faint planetary atmospheres across vast interstellar distances."
+  },
+  {
+    "url": "https://www.timeanddate.com/astronomy/equinox-not-equal.html",
+    "title": "Why Day and Night Are Not Exactly Equal on the Equinox",
+    "topic": "Seasonal Cycles",
+    "summary": "Although equinox translates to equal night, atmospheric refraction and the apparent width of the Sun's disk gently extend daylight past twelve hours. This clear explanation unpacks the subtle optics behind sunrise, sunset, and the true date of equilux for observers across different latitudes."
+  },
+  {
+    "url": "https://www.timeanddate.com/astronomy/moon/super-full-moon.html",
+    "title": "What Makes a Supermoon Appear Brighter at Perigee?",
+    "topic": "Lunar Cycles",
+    "summary": "Because the Moon traces an elliptical orbit around Earth, some full moons coincide closely with perigee—its nearest orbital approach. Here is a grounded look at how shifting orbital distance alters lunar brightness, apparent size, and coastal tidal ranges without slipping into sensationalized headlines."
+  },
+  {
+    "url": "https://science.nasa.gov/universe/galaxies/",
+    "title": "Galaxies: Spiral Arms, Cosmic Webs, and Island Universes",
+    "topic": "Deep Sky",
+    "summary": "Billions of galaxies drift across the observable cosmos in spirals, ellipses, and irregular clusters bound together by gravity and dark matter. This accessible guide introduces how astronomers classify galactic shapes and trace the slow collisions that reshape starlight over hundreds of millions of years."
+  },
+  {
+    "url": "https://science.nasa.gov/solar-system/comets/",
+    "title": "Comets: Icy Wanderers From the Outer Reaches of the Solar System",
+    "topic": "Planetary Science",
+    "summary": "Frozen leftovers from the earliest chapter of our solar system, comets awaken with glowing comas and sweeping dust tails whenever their elongated paths swing near the Sun. This reference explores their origins in the Kuiper Belt and Oort Cloud alongside humanity's long fascination with unexpected sky visitors."
+  },
+  {
+    "url": "https://science.nasa.gov/solar-system/meteors-meteorites/",
+    "title": "Meteor Showers, Cosmic Dust, and Brief Streaks Across Dark Skies",
+    "topic": "Skywatching",
+    "summary": "Each year Earth crosses trails of debris shed by ancient comets and asteroids, turning fragile grains of dust into fleeting ribbons of light high in the upper atmosphere. Learn how radiant points guide evening skywatchers and why pre-dawn hours consistently offer the clearest viewing windows."
+  },
+  {
+    "url": "https://www.timeanddate.com/calendar/winter-solstice.html",
+    "title": "The December Solstice: Shortest Day and Turning of the Light",
+    "topic": "Seasonal Cycles",
+    "summary": "Marking the Sun's southernmost declination each December, the solstice brings the shortest daylight in the Northern Hemisphere and the height of summer in the Southern Hemisphere. This seasonal almanac explains the orbital geometry behind the turning of the year and its place in global winter traditions."
+  },
+  {
+    "url": "https://www.timeanddate.com/astronomy/sights-to-see.html",
+    "title": "Seasonal Highlights: Visible Planets, Conjunctions, and Sky Alignments",
+    "topic": "Observing Notes",
+    "summary": "You do not need an observatory dome to follow bright planetary pairings, slender crescent moon encounters, and seasonal constellations. This regularly updated sky calendar gathers accessible naked-eye sights so readers can step outside at dusk with a calm, reliable sense of where to look."
+  },
+  {
+    "url": "https://science.nasa.gov/sun/",
+    "title": "Living With a Dynamic Star: Solar Cycles, Flares, and Auroras",
+    "topic": "Astronomy",
+    "summary": "The Sun follows an eleven-year magnetic rhythm that modulates sunspots, solar wind streams, and luminous auroras shimmering over high-latitude horizons. NASA's solar portal explains how space weather links our quiet daily daylight to energetic magnetic processes unfolding millions of kilometers away."
+  }
+]

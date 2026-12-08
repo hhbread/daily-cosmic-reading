@@ -1,0 +1,185 @@
+{
+  "site": {
+    "name": "Daily Cosmic Reading",
+    "short_name": "Cosmic Reading",
+    "tagline": "Curated Daily Essays on Astronomy, Celestial Culture & Mindful Reflection",
+    "description": "An independent daily reading digest curating thoughtful essays, observational guides, and cultural perspectives across astronomy, seasonal skywatching, symbolism, and contemplative living.",
+    "domain": "https://read.zaxun.com",
+    "language": "en",
+    "locale": "en_US",
+    "author": "Daily Cosmic Reading Editorial Desk",
+    "repo_url": "https://github.com/hhbread/daily-cosmic-reading",
+    "contact_note": "Curated openly on GitHub as an editorial reading journal.",
+    "about_paragraphs": [
+      "Daily Cosmic Reading is a quiet, editor-curated publication dedicated to slow reading about the night sky, seasonal astronomy, mythic symbolism, and reflective living. Each edition brings together a focused reading list of essays, skywatching almanacs, and cultural commentary worth spending time with.",
+      "Every link featured in our editions is verified for accessibility before publication and paired with an independent editorial note explaining why the piece matters today. Alongside newly published essays from independent writers, each issue weaves in enduring reference works from observatories, museums, and scientific institutions.",
+      "To keep worthwhile writing from disappearing into the daily feed, each issue also reserves a dedicated section to revisit notable essays from our recent archive."
+    ]
+  },
+  "ui_labels": {
+    "nav_home": "Latest Editions",
+    "nav_archive": "Archive",
+    "nav_about": "About",
+    "nav_rss": "RSS Feed",
+    "hero_eyebrow": "Daily Editorial Reading List",
+    "latest_edition_badge": "Latest Edition",
+    "recent_editions_heading": "Recent 30 Editions",
+    "read_edition_cta": "Read Full Digest",
+    "editors_note_label": "Editor's Note",
+    "read_source_cta": "Read Original Essay",
+    "reference_badge": "Reference Pick",
+    "curated_badge": "Featured Reading",
+    "revisit_heading": "Worth Re-Reading from the Archive",
+    "revisit_subtitle": "Selected essays originally featured at least seven days ago that remain rewarding on a second look.",
+    "prev_edition": "Previous Edition",
+    "next_edition": "Next Edition",
+    "archive_heading": "Complete Digest Archive",
+    "archive_subtitle": "Browse every published edition of Daily Cosmic Reading chronologically.",
+    "about_heading": "About Daily Cosmic Reading",
+    "items_count_suffix": "curated readings",
+    "first_featured_label": "Originally featured"
+  },
+  "digest": {
+    "min_items": 10,
+    "max_items": 16,
+    "inbox_min": 9,
+    "inbox_max": 12,
+    "authority_min": 3,
+    "authority_max": 4,
+    "homepage_limit": 30,
+    "readme_limit": 30,
+    "rss_limit": 30,
+    "editors_note_min_words": 52,
+    "editors_note_max_words": 70,
+    "editorial_intro_template": "In today's {date} edition of {site_name}, our desk gathers {total_count} readings spanning {topics_summary}. Each selection is paired with an editorial perspective to help you navigate sky events, symbolic traditions, and reflective ideas with unhurried focus.",
+    "note_enrichment_templates": [
+      "Placed within today's {topic} reading thread, this piece rewards unhurried attention by connecting observational details with broader reflective context, offering readers practical framing they can revisit across the turning seasons.",
+      "Our editors included this {topic} selection for its clear structure and grounded voice, bridging historical curiosity with contemporary reflection so readers walk away with memorable context rather than fleeting headlines.",
+      "Within our {topic} selections, this essay stands out for balancing accessible explanation with thoughtful depth, making it a steady companion for evening reading, journaling, or quiet seasonal study.",
+      "Chosen for readers exploring {topic}, the article brings patient clarity to subtle themes and pairs naturally with today's reference guides for anyone building a personal reading notebook."
+    ]
+  },
+  "revisit": {
+    "enabled": true,
+    "after_days": 7,
+    "min_items": 2,
+    "max_items": 3,
+    "max_revisits_per_url": 2
+  },
+  "health_check": {
+    "enabled": true,
+    "timeout_seconds": 12,
+    "max_concurrency": 8,
+    "user_agent": "Mozilla/5.0 (compatible; DailyCosmicReading/1.0; +https://read.zaxun.com/about/)",
+    "login_url_patterns": [
+      "/login",
+      "/signin",
+      "/sign-in",
+      "/auth/",
+      "/account/login",
+      "/users/sign_in",
+      "wp-login.php",
+      "/sso",
+      "/oauth/authorize"
+    ],
+    "login_title_keywords": [
+      "sign in",
+      "log in",
+      "login required",
+      "member login",
+      "access denied"
+    ]
+  },
+  "websub": {
+    "hub_url": "https://pubsubhubbub.appspot.com/",
+    "feed_urls": [
+      "https://read.zaxun.com/rss.xml"
+    ]
+  },
+  "authority_pool": [
+    {
+      "url": "https://science.nasa.gov/skywatching/",
+      "title": "NASA Skywatching Guide: Monthly Celestial Events and Planetary Sightings",
+      "topic": "Skywatching",
+      "summary": "NASA's skywatching portal tracks visible planets, lunar conjunctions, meteor showers, and seasonal milestones with accessible observing charts. Whether you step outside for five minutes after dusk or plan a weekend stargazing session, this authoritative reference anchors celestial reading in what is actually unfolding overhead across the night sky this month."
+    },
+    {
+      "url": "https://www.timeanddate.com/astronomy/moon/phases.html",
+      "title": "Understanding Lunar Phases and the Synodic Cycle",
+      "topic": "Lunar Cycles",
+      "summary": "Timeanddate offers one of the clearest visual explanations of how the Moon moves from new to full and back again across its 29.5-day synodic cycle. Pairing geometric clarity with local calendar precision, it serves as an indispensable reference companion whenever readers reflect on lunar timing, tidal cycles, and seasonal sky rhythms."
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Constellation",
+      "title": "The History and Modern Boundaries of the Eighty-Eight Constellations",
+      "topic": "Celestial History",
+      "summary": "Drawing together historical star catalogs and modern International Astronomical Union boundaries, this comprehensive reference traces how navigators, mythmakers, and astronomers organized the celestial sphere into eighty-eight recognized constellations. It illuminates the enduring bridge between practical celestial navigation and the storytelling traditions passed down across ancient and contemporary cultures."
+    },
+    {
+      "url": "https://www.timeanddate.com/eclipse/",
+      "title": "Solar and Lunar Eclipses: Geometry, Visibility, and Upcoming Cycles",
+      "topic": "Astronomy",
+      "summary": "Eclipses have captivated skywatchers and chroniclers for millennia, yet their mechanics remain wonderfully clear once mapped across orbital nodes. This reference portal outlines umbra and penumbra shadows, eclipse seasons, and global visibility paths so readers can appreciate both the mathematical precision and quiet wonder of these celestial alignments."
+    },
+    {
+      "url": "https://www.timeanddate.com/calendar/seasons.html",
+      "title": "Equinoxes, Solstices, and the Astronomical Rhythm of the Seasons",
+      "topic": "Seasonal Cycles",
+      "summary": "Why do the solstices and equinoxes mark turning points in so many calendar and cultural traditions around the globe? This concise reference details Earth's axial tilt, solar declination, and day-length shifts across hemispheres, giving grounded astronomical context to the seasonal thresholds that shape both nature and personal reflection."
+    },
+    {
+      "url": "https://earthsky.org/tonight/",
+      "title": "EarthSky Tonight: Daily Notes on the Moon, Bright Stars, and Planets",
+      "topic": "Observing Notes",
+      "summary": "Updated continuously by seasoned astronomy educators, EarthSky Tonight translates complex ephemeris tables into friendly evening observing prompts anyone can follow without specialized equipment. Readers looking to build a gentle daily habit of noticing the twilight sky will find dependable guidance on lunar pairings, bright stars, and seasonal constellations."
+    },
+    {
+      "url": "https://www.esa.int/Science_Exploration/Space_Science",
+      "title": "European Space Agency: Ongoing Missions Mapping the Deep Cosmos",
+      "topic": "Space Science",
+      "summary": "From billion-star astrometry to deep-sky cosmology, the European Space Agency documents how modern space instruments refine humanity's portrait of the wider universe. Exploring these mission dispatches adds contemporary scientific clarity alongside classical sky lore, reminding readers how patient observation continually expands our horizon of curiosity."
+    },
+    {
+      "url": "https://www.planetary.org/night-sky",
+      "title": "The Planetary Society: Night Sky Guide for Backyard Observers",
+      "topic": "Skywatching",
+      "summary": "Curated by planetary scientists and public science communicators, this observing hub highlights notable sky events, binocular targets, and naked-eye planetary appearances throughout the year. It encourages slower, more observant evenings outdoors by connecting backyard stargazing directly to active missions exploring our neighboring worlds."
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ecliptic",
+      "title": "The Ecliptic Plane: Apparent Solar Path and Zodiacal Geometry",
+      "topic": "Cultural Astronomy",
+      "summary": "The ecliptic defines the apparent annual path of the Sun against the background stars and serves as the geometric backbone for both celestial coordinate systems and classical calendar lore. Reading the foundational geometry clarifies how orbital inclination, seasons, and ancient skykeeping traditions grew from the same shared sky."
+    },
+    {
+      "url": "https://science.nasa.gov/moon/",
+      "title": "NASA Moon Portal: Exploration, Geology, and Cultural Wonder",
+      "topic": "Lunar Cycles",
+      "summary": "Our nearest celestial neighbor governs ocean tides, night illumination, and centuries of poetic reflection across every human culture. NASA's dedicated lunar resource blends surface geology, orbital dynamics, and ongoing exploration updates in a clear format that rewards both curious newcomers and seasoned evening skywatchers."
+    },
+    {
+      "url": "https://www.space.com/skywatching",
+      "title": "Space.com Skywatching: Monthly Guides to Planets, Comets, and Starfields",
+      "topic": "Observing Notes",
+      "summary": "Bringing together timely sky alerts, constellation primers, and seasonal comet tracking, this editorial desk translates astronomical forecasts into clear evening schedules. It pairs effortlessly with deeper essays whenever readers want to step outside and verify a planetary conjunction or bright star with their own eyes."
+    },
+    {
+      "url": "https://aeon.co/philosophy",
+      "title": "Aeon Philosophy: Longform Essays on Time, Perception, and Meaning",
+      "topic": "Reflective Culture",
+      "summary": "Aeon publishes unhurried, deeply reported essays by philosophers and historians exploring how human beings interpret time, uncertainty, attention, and our place within a vast universe. Weaving a longform philosophical essay into a daily celestial reading list encourages slower, more deliberate reflection beyond everyday news cycles."
+    },
+    {
+      "url": "https://www.timeanddate.com/astronomy/night/",
+      "title": "Interactive Night Sky Map and Local Planet Visibility Reference",
+      "topic": "Skywatching",
+      "summary": "Knowing which constellations rise after sunset transforms unfamiliar star names into reliable seasonal companions across the year. This interactive reference helps readers check planetary visibility, twilight stages, and prominent stars from any latitude, bridging quiet reading desk curiosity with real-world evening observation."
+    },
+    {
+      "url": "https://science.nasa.gov/solar-system/planets/",
+      "title": "NASA Planetary Overview: Worlds of Our Solar System",
+      "topic": "Astronomy",
+      "summary": "Each wandering planet carries both a rich mythological heritage and a remarkable physical story uncovered by decades of robotic exploration. NASA's planetary hub provides concise, up-to-date portraits from Mercury through Neptune, grounding symbolic imagination and cultural reading in vivid, verifiable astronomical reality."
+    }
+  ]
+}

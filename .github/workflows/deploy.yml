@@ -1,0 +1,65 @@
+name: Build and Deploy Daily Cosmic Reading
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "data/inbox/**"
+      - "config.json"
+      - "scripts/**"
+      - ".github/workflows/deploy.yml"
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-cosmic-reading-deploy
+  cancel-in-progress: false
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install --no-cache-dir -r requirements.txt
+
+      - name: Build static site and sync README
+        run: python scripts/build_site.py
+
+      - name: Commit updated README and archive state
+        run: |
+          git config user.name "Daily Cosmic Reading Bot"
+          git config user.email "editorial-bot@read.zaxun.com"
+          git add README.md data/state.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: refresh reading digest and archive state [skip ci]"
+            git push
+          else
+            echo "No changes in README.md or data/state.json."
+          fi
+
+      - name: Deploy dist to Cloudflare Pages
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy dist --project-name=daily-cosmic-reading --branch=main
+
+      - name: Notify WebSub Hub
+        run: |
+          sleep 3
+          python scripts/build_site.py --notify-only
