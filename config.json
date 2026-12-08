@@ -70,8 +70,14 @@
   "health_check": {
     "enabled": true,
     "timeout_seconds": 12,
-    "max_concurrency": 8,
-    "user_agent": "Mozilla/5.0 (compatible; DailyCosmicReading/1.0; +https://read.zaxun.com/about/)",
+    "max_concurrency": 3,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "waf_tolerant_domains": [
+      "medium.com",
+      "substack.com",
+      "tumblr.com",
+      "blogspot.com"
+    ],
     "login_url_patterns": [
       "/login",
       "/signin",

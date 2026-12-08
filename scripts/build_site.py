@@ -176,6 +176,16 @@ def craft_editors_note(
     return text
 
 
+def is_waf_tolerant_domain(host: str, waf_domains: list[str]) -> bool:
+    """判断主机名是否属于配置中开启严格 WAF 防护的知名写作平台（支持子域名后缀匹配）。"""
+    host_l = host.lower().strip(".")
+    for dom in waf_domains:
+        d = dom.lower().strip(".")
+        if d and (host_l == d or host_l.endswith(f".{d}")):
+            return True
+    return False
+
+
 async def check_single_url(
     client: httpx.AsyncClient,
     semaphore: asyncio.Semaphore,
@@ -185,10 +195,9 @@ async def check_single_url(
     """
     前置 URL 可用性体检：
     1. 协议合法性校验；
-    2. HTTP 响应必须严格为 200；
-    3. 最终落地地址不得跳转至登录/授权页；
-    4. 响应头 X-Robots-Tag 及 HTML meta robots/googlebot 不得含 noindex；
-    5. 页面标题不得命中登录墙关键词。
+    2. 正常要求 HTTP 200，遇到 429 或连接重置时自动退避重试一次；
+    3. 对开启严格 WAF 的知名写作平台（waf_tolerant_domains），仅当遇到 403/429/连接重置时宽容放行，
+       但对 404/410/5xx、跳转登录页及 noindex 仍严格拦截（不拦截 nofollow）。
     """
     url = str(item.get("url", "")).strip()
     parsed = urlparse(url)
@@ -197,17 +206,50 @@ async def check_single_url(
 
     login_url_patterns = [p.lower() for p in hc_cfg.get("login_url_patterns", [])]
     login_title_keywords = [k.lower() for k in hc_cfg.get("login_title_keywords", [])]
+    waf_domains: list[str] = hc_cfg.get("waf_tolerant_domains", [])
+    is_waf_platform = is_waf_tolerant_domain(parsed.hostname or parsed.netloc, waf_domains)
 
-    async with semaphore:
-        try:
-            resp = await client.get(url)
-        except httpx.TimeoutException:
-            return False, "request_timeout", item
-        except httpx.HTTPError as exc:
-            return False, f"http_error:{type(exc).__name__}", item
+    resp: httpx.Response | None = None
+    last_err: str | None = None
+
+    for attempt in range(2):
+        async with semaphore:
+            try:
+                resp = await client.get(url)
+                last_err = None
+            except httpx.TimeoutException:
+                resp = None
+                last_err = "request_timeout"
+            except httpx.HTTPError as exc:
+                resp = None
+                last_err = f"http_error:{type(exc).__name__}"
+
+        # 遇到限流或协议重置时稍作退避再试一次，优先获取真实 200 做完整体检
+        should_retry = (
+            (resp is not None and resp.status_code == 429)
+            or (last_err == "http_error:RemoteProtocolError")
+        )
+        if should_retry and attempt == 0:
+            await asyncio.sleep(1.5)
+            continue
+        break
+
+    if last_err is not None or resp is None:
+        if is_waf_platform and last_err == "http_error:RemoteProtocolError":
+            cleaned_item = dict(item)
+            cleaned_item["url"] = url
+            cleaned_item["_check_note"] = f"waf_tolerant:{last_err}"
+            return True, cleaned_item["_check_note"], cleaned_item
+        return False, last_err or "request_failed", item
 
     if resp.status_code != 200:
-        return False, f"http_status_{resp.status_code}", item
+        reason = f"http_status_{resp.status_code}"
+        if is_waf_platform and resp.status_code in {403, 429}:
+            cleaned_item = dict(item)
+            cleaned_item["url"] = url
+            cleaned_item["_check_note"] = f"waf_tolerant:{reason}"
+            return True, cleaned_item["_check_note"], cleaned_item
+        return False, reason, item
 
     final_url = str(resp.url)
     final_parsed = urlparse(final_url)
@@ -444,7 +486,11 @@ def build_editions_and_update_state(
             )
             for item in checked_ok:
                 verified_cache[item["normalized_url"]] = "ok"
-                print(f"  [PASS] {item['url']}")
+                note = item.pop("_check_note", "")
+                if note:
+                    print(f"  [PASS-WAF] {item['url']} | {note}")
+                else:
+                    print(f"  [PASS] {item['url']}")
             for bad_url, reason in dropped:
                 verified_cache[normalize_url(bad_url)] = f"dropped:{reason}"
                 print(f"  [DROP] {bad_url} | reason={reason}")
