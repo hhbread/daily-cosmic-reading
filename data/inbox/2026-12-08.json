@@ -1,0 +1,56 @@
+[
+  {
+    "url": "https://science.nasa.gov/solar-system/",
+    "title": "Exploring Our Solar System: Orbits, Worlds, and Cosmic Neighborhood",
+    "summary": "From the blazing inner worlds of Mercury and Venus to the icy reaches beyond Neptune, our solar system offers an astonishing blueprint of planetary diversity. NASA's portal brings together spacecraft discoveries, orbital context, and accessible reference charts for curious skywatchers.",
+    "topic": "Planetary Science"
+  },
+  {
+    "url": "https://science.nasa.gov/universe/",
+    "title": "The Expanding Universe: From Ancient Starlight to Deep Space Telescopes",
+    "summary": "Looking into the night sky means looking backward across millions and billions of years of cosmic history. This foundational guide introduces cosmology, star formation, and the modern observatories helping humanity interpret the vast architecture of space and time.",
+    "topic": "Astronomy"
+  },
+  {
+    "url": "https://science.nasa.gov/universe/black-holes/",
+    "title": "Black Holes: Gravity's Extremes and the Bending of Spacetime",
+    "summary": "Once considered purely mathematical curiosities, black holes now sit at the center of our understanding of galaxy evolution and relativistic physics. This clear introduction unpacks event horizons, stellar remnants, and how telescopes observe glowing disks surrounding invisible giants.",
+    "topic": "Deep Sky"
+  },
+  {
+    "url": "https://science.nasa.gov/solar-system/asteroids/",
+    "title": "Asteroids: Rocky Time Capsules From the Birth of the Planets",
+    "summary": "Scattered mainly between Mars and Jupiter, asteroids preserve untouched minerals from the earliest era of planet formation over four billion years ago. Reading their orbital stories illuminates both the history of Earth and the dynamic geometry of our planetary neighborhood.",
+    "topic": "Planetary Science"
+  },
+  {
+    "url": "https://www.timeanddate.com/astronomy/meteor-shower/",
+    "title": "Annual Meteor Showers Calendar and Peak Observing Windows",
+    "summary": "Throughout the calendar year, predictable meteor showers reward patient observers willing to linger under dark skies after midnight. This practical observing almanac tracks peak dates, radiant constellations, and moonlight conditions for major annual showers across both hemispheres.",
+    "topic": "Skywatching"
+  },
+  {
+    "url": "https://www.timeanddate.com/astronomy/planets/",
+    "title": "Night Sky Planet Tracker: When and Where to Spot Bright Worlds",
+    "summary": "Mercury, Venus, Mars, Jupiter, and Saturn shift steadily along the ecliptic from month to month, creating vivid evening and dawn pairings. This interactive visibility guide helps readers locate bright planets from their own horizon without complex star-chart software.",
+    "topic": "Observing Notes"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Lunar_phase",
+    "title": "The Geometry of Lunar Phases Across Monthly Sky Cycles",
+    "summary": "As the Moon orbits Earth, the changing angle of sunlight across its surface produces the familiar progression from slender waxing crescent to luminous full moon and waning gibbous. This reference clarifies lunar terminology, libration, and how hemispheres perceive lunar illumination differently.",
+    "topic": "Lunar Cycles"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Equinox",
+    "title": "Equinoxes in Astronomy, Calendars, and Global Seasonal Traditions",
+    "summary": "Twice each year the celestial equator intersects the ecliptic at the vernal and autumnal equinoxes, marking a pivotal balance in Earth's annual journey around the Sun. This detailed overview connects orbital mechanics with the diverse calendars and cultural observances inspired by these crossings.",
+    "topic": "Seasonal Cycles"
+  },
+  {
+    "url": "https://science.nasa.gov/earth/",
+    "title": "Earth as a Living Planet: Atmosphere, Seasons, and Orbital Balance",
+    "summary": "Viewing Earth from orbital perspectives reminds us how delicately axial tilt, atmosphere, and solar energy sustain our biosphere. NASA's Earth science portal pairs satellite observations with clear narratives on climate rhythms, oceans, and planetary cycles.",
+    "topic": "Earth & Sky"
+  }
+]
