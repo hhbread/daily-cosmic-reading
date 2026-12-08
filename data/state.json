@@ -1441,6 +1441,40 @@
       "impressions": 1,
       "revisit_count": 0,
       "last_revisit": null
+    },
+    "https://dearzodiac.blogspot.com/2026/11/leo-horoscope-2027-year-of-bold-moves.html": {
+      "url": "https://dearzodiac.blogspot.com/2026/11/leo-horoscope-2027-year-of-bold-moves.html",
+      "title": "Leo Horoscope 2027: A Year of Bold Moves and Bright Stages",
+      "topic": "Astrology",
+      "source_domain": "dearzodiac.blogspot.com",
+      "editors_note": "This Leo forecast treats 2027 as a year that rewards visibility: bold professional moves, creative risks taken in public, and stages both literal and figurative. It maps where the sign's confidence will be tested, where applause is likely to follow effort, and why the year's quieter months matter for deciding which spotlight is actually worth stepping into.",
+      "source_type": "inbox",
+      "first_seen": "2026-11-29",
+      "featured_dates": [
+        "2026-11-29"
+      ],
+      "revisit_dates": [
+        "2026-12-06"
+      ],
+      "impressions": 2,
+      "revisit_count": 1,
+      "last_revisit": "2026-12-06"
+    },
+    "https://dearzodiac.blogspot.com/2026/12/leo-horoscope-2027-bright-stage-bigger.html": {
+      "url": "https://dearzodiac.blogspot.com/2026/12/leo-horoscope-2027-bright-stage-bigger.html",
+      "title": "Leo Horoscope 2027: Bright Stage, Bigger Applause",
+      "topic": "Astrology",
+      "source_domain": "dearzodiac.blogspot.com",
+      "editors_note": "Leo's 2027 arrives with the house lights already up, and this forecast examines what the sign does with a year of visibility. It moves through creative work, romance, and reputation season by season, separating applause that nourishes from attention that merely flatters. Performers at heart will appreciate its honest counsel on timing, generosity, and knowing when to leave the stage.",
+      "source_type": "inbox",
+      "first_seen": "2026-12-03",
+      "featured_dates": [
+        "2026-12-03"
+      ],
+      "revisit_dates": [],
+      "impressions": 1,
+      "revisit_count": 0,
+      "last_revisit": null
     }
   },
   "issues": {
@@ -1869,7 +1903,7 @@
     "2026-11-29": {
       "date": "2026-11-29",
       "lead_title": "Daily Cosmic Reading — 2026-11-29",
-      "intro": "In today's 2026-11-29 edition of Daily Cosmic Reading, our desk gathers 10 readings spanning Astrology, Lunar Cycles, Celestial History, Zodiac. Each selection is paired with an editorial perspective to help you navigate sky events, symbolic traditions, and reflective ideas with unhurried focus.",
+      "intro": "In today's 2026-11-29 edition of Daily Cosmic Reading, our desk gathers 11 readings spanning Astrology, Lunar Cycles, Celestial History, Zodiac. Each selection is paired with an editorial perspective to help you navigate sky events, symbolic traditions, and reflective ideas with unhurried focus.",
       "topics": [
         "Astrology",
         "Lunar Cycles",
@@ -1902,6 +1936,17 @@
         },
         {
           "position": 3,
+          "url": "https://dearzodiac.blogspot.com/2026/11/leo-horoscope-2027-year-of-bold-moves.html",
+          "normalized_url": "https://dearzodiac.blogspot.com/2026/11/leo-horoscope-2027-year-of-bold-moves.html",
+          "title": "Leo Horoscope 2027: A Year of Bold Moves and Bright Stages",
+          "topic": "Astrology",
+          "source_domain": "dearzodiac.blogspot.com",
+          "source_type": "inbox",
+          "editors_note": "This Leo forecast treats 2027 as a year that rewards visibility: bold professional moves, creative risks taken in public, and stages both literal and figurative. It maps where the sign's confidence will be tested, where applause is likely to follow effort, and why the year's quieter months matter for deciding which spotlight is actually worth stepping into.",
+          "word_count": 57
+        },
+        {
+          "position": 4,
           "url": "https://www.timeanddate.com/astronomy/moon/phases.html",
           "normalized_url": "https://www.timeanddate.com/astronomy/moon/phases.html",
           "title": "Understanding Lunar Phases and the Synodic Cycle",
@@ -1912,7 +1957,7 @@
           "word_count": 70
         },
         {
-          "position": 4,
+          "position": 5,
           "url": "https://telegra.ph/Virgo-Horoscope-2027-A-Year-of-Steady-Craft-and-Quiet-Wins-11-29",
           "normalized_url": "https://telegra.ph/Virgo-Horoscope-2027-A-Year-of-Steady-Craft-and-Quiet-Wins-11-29",
           "title": "Virgo Horoscope 2027: A Year of Steady Craft and Quiet Wins",
@@ -1923,7 +1968,7 @@
           "word_count": 56
         },
         {
-          "position": 5,
+          "position": 6,
           "url": "https://jiosmancy.tistory.com/5",
           "normalized_url": "https://jiosmancy.tistory.com/5",
           "title": "Sagittarius Horoscope 2027: Wider Horizons, Honest Fire",
@@ -1932,17 +1977,6 @@
           "source_type": "inbox",
           "editors_note": "This Sagittarius forecast frames 2027 as a year of expansion with a conscience: wider travel, bigger questions, and fire tempered by honesty. It traces the sign's appetite for distance and meaning through career chances, study, and love, asking what happens when the archer's restlessness is given a direction worthy of it rather than another departure for its own sake.",
           "word_count": 59
-        },
-        {
-          "position": 6,
-          "url": "https://en.wikipedia.org/wiki/Constellation",
-          "normalized_url": "https://en.wikipedia.org/wiki/Constellation",
-          "title": "The History and Modern Boundaries of the Eighty-Eight Constellations",
-          "topic": "Celestial History",
-          "source_domain": "en.wikipedia.org",
-          "source_type": "authority",
-          "editors_note": "Drawing together historical star catalogs and modern International Astronomical Union boundaries, this comprehensive reference traces how navigators, mythmakers, and astronomers organized the celestial sphere into eighty-eight recognized constellations. It illuminates the enduring bridge between practical celestial navigation and the storytelling traditions passed down across ancient and contemporary cultures. Chosen for readers exploring Celestial History, the article brings patient clarity to subtle themes and pairs naturally with today's reference guides for.",
-          "word_count": 70
         },
         {
           "position": 7,
@@ -1957,6 +1991,17 @@
         },
         {
           "position": 8,
+          "url": "https://en.wikipedia.org/wiki/Constellation",
+          "normalized_url": "https://en.wikipedia.org/wiki/Constellation",
+          "title": "The History and Modern Boundaries of the Eighty-Eight Constellations",
+          "topic": "Celestial History",
+          "source_domain": "en.wikipedia.org",
+          "source_type": "authority",
+          "editors_note": "Drawing together historical star catalogs and modern International Astronomical Union boundaries, this comprehensive reference traces how navigators, mythmakers, and astronomers organized the celestial sphere into eighty-eight recognized constellations. It illuminates the enduring bridge between practical celestial navigation and the storytelling traditions passed down across ancient and contemporary cultures. Chosen for readers exploring Celestial History, the article brings patient clarity to subtle themes and pairs naturally with today's reference guides for.",
+          "word_count": 70
+        },
+        {
+          "position": 9,
           "url": "https://dashing-magnolia-13grhdx.mystrikingly.com/blog/understanding-an-aquarius-woman-brilliant-independent-unpredictable",
           "normalized_url": "https://dashing-magnolia-13grhdx.mystrikingly.com/blog/understanding-an-aquarius-woman-brilliant-independent-unpredictable",
           "title": "Understanding an Aquarius Woman: Brilliant, Independent, Unpredictable",
@@ -1965,17 +2010,6 @@
           "source_type": "inbox",
           "editors_note": "This character study of the Aquarius woman takes her contradictions seriously: the brilliant detachment, the fierce independence, and the unpredictability that unsettles people who prefer their affections predictable. It explores how she thinks, loves, and withdraws, and what it actually takes to be trusted by a sign that gives its loyalty rarely but keeps it completely.",
           "word_count": 56
-        },
-        {
-          "position": 9,
-          "url": "https://www.timeanddate.com/eclipse/",
-          "normalized_url": "https://www.timeanddate.com/eclipse/",
-          "title": "Solar and Lunar Eclipses: Geometry, Visibility, and Upcoming Cycles",
-          "topic": "Astronomy",
-          "source_domain": "timeanddate.com",
-          "source_type": "authority",
-          "editors_note": "Eclipses have captivated skywatchers and chroniclers for millennia, yet their mechanics remain wonderfully clear once mapped across orbital nodes. This reference portal outlines umbra and penumbra shadows, eclipse seasons, and global visibility paths so readers can appreciate both the mathematical precision and quiet wonder of these celestial alignments. Chosen for readers exploring Astronomy, the article brings patient clarity to subtle themes and pairs naturally with today's reference guides for anyone.",
-          "word_count": 70
         },
         {
           "position": 10,
@@ -1987,12 +2021,23 @@
           "source_type": "inbox",
           "editors_note": "Beneath the Capricorn man's reputation for relentless ambition, this portrait looks for the softer centre the title promises: tenderness expressed through reliability rather than words. It follows how he loves, works, and lets his guard down, examining the difference between his public discipline and the private devotion he reserves for the very few people admitted past it.",
           "word_count": 57
+        },
+        {
+          "position": 11,
+          "url": "https://www.timeanddate.com/eclipse/",
+          "normalized_url": "https://www.timeanddate.com/eclipse/",
+          "title": "Solar and Lunar Eclipses: Geometry, Visibility, and Upcoming Cycles",
+          "topic": "Astronomy",
+          "source_domain": "timeanddate.com",
+          "source_type": "authority",
+          "editors_note": "Eclipses have captivated skywatchers and chroniclers for millennia, yet their mechanics remain wonderfully clear once mapped across orbital nodes. This reference portal outlines umbra and penumbra shadows, eclipse seasons, and global visibility paths so readers can appreciate both the mathematical precision and quiet wonder of these celestial alignments. Chosen for readers exploring Astronomy, the article brings patient clarity to subtle themes and pairs naturally with today's reference guides for anyone.",
+          "word_count": 70
         }
       ],
       "revisit_items": [],
-      "total_words": 732,
-      "content_hash": "455b97d8e46b2079",
-      "updated_at": "2026-12-08T12:50:30Z"
+      "total_words": 800,
+      "content_hash": "04755c7f4938d970",
+      "updated_at": "2026-12-08T13:12:33Z"
     },
     "2026-11-30": {
       "date": "2026-11-30",
@@ -2447,13 +2492,13 @@
     "2026-12-03": {
       "date": "2026-12-03",
       "lead_title": "Daily Cosmic Reading — 2026-12-03",
-      "intro": "In today's 2026-12-03 edition of Daily Cosmic Reading, our desk gathers 13 readings spanning Astrology, Observing Notes, Space Science, Lunar Cycles. Each selection is paired with an editorial perspective to help you navigate sky events, symbolic traditions, and reflective ideas with unhurried focus.",
+      "intro": "In today's 2026-12-03 edition of Daily Cosmic Reading, our desk gathers 14 readings spanning Astrology, Observing Notes, Space Science, Lunar Cycles. Each selection is paired with an editorial perspective to help you navigate sky events, symbolic traditions, and reflective ideas with unhurried focus.",
       "topics": [
         "Astrology",
         "Observing Notes",
         "Space Science",
         "Lunar Cycles",
-        "Skywatching"
+        "Zodiac"
       ],
       "items": [
         {
@@ -2469,6 +2514,17 @@
         },
         {
           "position": 2,
+          "url": "https://dearzodiac.blogspot.com/2026/12/leo-horoscope-2027-bright-stage-bigger.html",
+          "normalized_url": "https://dearzodiac.blogspot.com/2026/12/leo-horoscope-2027-bright-stage-bigger.html",
+          "title": "Leo Horoscope 2027: Bright Stage, Bigger Applause",
+          "topic": "Astrology",
+          "source_domain": "dearzodiac.blogspot.com",
+          "source_type": "inbox",
+          "editors_note": "Leo's 2027 arrives with the house lights already up, and this forecast examines what the sign does with a year of visibility. It moves through creative work, romance, and reputation season by season, separating applause that nourishes from attention that merely flatters. Performers at heart will appreciate its honest counsel on timing, generosity, and knowing when to leave the stage.",
+          "word_count": 60
+        },
+        {
+          "position": 3,
           "url": "https://water-signs-depth.blogspot.com/2026/12/scorpio-horoscope-2027-deep-waters-bold.html",
           "normalized_url": "https://water-signs-depth.blogspot.com/2026/12/scorpio-horoscope-2027-deep-waters-bold.html",
           "title": "Scorpio Horoscope 2027: Deep Waters, Bold New Currents",
@@ -2479,7 +2535,7 @@
           "word_count": 57
         },
         {
-          "position": 3,
+          "position": 4,
           "url": "https://earthsky.org/tonight/",
           "normalized_url": "https://earthsky.org/tonight/",
           "title": "EarthSky Tonight: Daily Notes on the Moon, Bright Stars, and Planets",
@@ -2490,7 +2546,7 @@
           "word_count": 70
         },
         {
-          "position": 4,
+          "position": 5,
           "url": "https://earthzodiacwisdom.wordpress.com/2026/12/03/virgo-horoscope-2027-small-steps-strong-harvests/",
           "normalized_url": "https://earthzodiacwisdom.wordpress.com/2026/12/03/virgo-horoscope-2027-small-steps-strong-harvests/",
           "title": "Virgo Horoscope 2027: Small Steps, Strong Harvests",
@@ -2501,7 +2557,7 @@
           "word_count": 58
         },
         {
-          "position": 5,
+          "position": 6,
           "url": "https://jiosmancy.mataroa.blog/blog/capricorn-horoscope-2027-patient-climb-lasting-summit/",
           "normalized_url": "https://jiosmancy.mataroa.blog/blog/capricorn-horoscope-2027-patient-climb-lasting-summit/",
           "title": "Capricorn Horoscope 2027: Patient Climb, Lasting Summit",
@@ -2510,17 +2566,6 @@
           "source_type": "inbox",
           "editors_note": "Capricorn climbs through 2027 at altitude, and this forecast keeps pace with the ascent rather than the summit photograph. It charts career moves, savings discipline, and shifting responsibilities across the year, noting where the slope steepens and where rest is strategy rather than surrender. A steady companion for readers building something meant to stand for decades.",
           "word_count": 56
-        },
-        {
-          "position": 6,
-          "url": "https://www.esa.int/Science_Exploration/Space_Science",
-          "normalized_url": "https://www.esa.int/Science_Exploration/Space_Science",
-          "title": "European Space Agency: Ongoing Missions Mapping the Deep Cosmos",
-          "topic": "Space Science",
-          "source_domain": "esa.int",
-          "source_type": "authority",
-          "editors_note": "From billion-star astrometry to deep-sky cosmology, the European Space Agency documents how modern space instruments refine humanity's portrait of the wider universe. Exploring these mission dispatches adds contemporary scientific clarity alongside classical sky lore, reminding readers how patient observation continually expands our horizon of curiosity. Placed within today's Space Science reading thread, this piece rewards unhurried attention by connecting observational details with broader reflective context, offering readers practical framing they.",
-          "word_count": 70
         },
         {
           "position": 7,
@@ -2535,6 +2580,17 @@
         },
         {
           "position": 8,
+          "url": "https://www.esa.int/Science_Exploration/Space_Science",
+          "normalized_url": "https://www.esa.int/Science_Exploration/Space_Science",
+          "title": "European Space Agency: Ongoing Missions Mapping the Deep Cosmos",
+          "topic": "Space Science",
+          "source_domain": "esa.int",
+          "source_type": "authority",
+          "editors_note": "From billion-star astrometry to deep-sky cosmology, the European Space Agency documents how modern space instruments refine humanity's portrait of the wider universe. Exploring these mission dispatches adds contemporary scientific clarity alongside classical sky lore, reminding readers how patient observation continually expands our horizon of curiosity. Placed within today's Space Science reading thread, this piece rewards unhurried attention by connecting observational details with broader reflective context, offering readers practical framing they.",
+          "word_count": 70
+        },
+        {
+          "position": 9,
           "url": "https://www.tumblr.com/water-zodiac-daily/834947256450957312/waning-gibbous-december-3-cancer-home-is-where",
           "normalized_url": "https://www.tumblr.com/water-zodiac-daily/834947256450957312/waning-gibbous-december-3-cancer-home-is-where",
           "title": "Waning Gibbous, December 3: Cancer, Home Is Where the Power Is",
@@ -2543,17 +2599,6 @@
           "source_type": "inbox",
           "editors_note": "For Cancer, the waning gibbous moon of December 3 turns attention toward the rooms where life actually happens. This short reflection considers home not as retreat but as the sign's seat of influence, where loyalty is organised and strength is stored. It suits readers settling their domestic world before the year's end, by lamplight rather than spotlight.",
           "word_count": 57
-        },
-        {
-          "position": 9,
-          "url": "https://www.planetary.org/night-sky",
-          "normalized_url": "https://www.planetary.org/night-sky",
-          "title": "The Planetary Society: Night Sky Guide for Backyard Observers",
-          "topic": "Skywatching",
-          "source_domain": "planetary.org",
-          "source_type": "authority",
-          "editors_note": "Curated by planetary scientists and public science communicators, this observing hub highlights notable sky events, binocular targets, and naked-eye planetary appearances throughout the year. It encourages slower, more observant evenings outdoors by connecting backyard stargazing directly to active missions exploring our neighboring worlds. Chosen for readers exploring Skywatching, the article brings patient clarity to subtle themes and pairs naturally with today's reference guides for anyone building a personal reading notebook.",
-          "word_count": 70
         },
         {
           "position": 10,
@@ -2579,13 +2624,13 @@
         },
         {
           "position": 12,
-          "url": "https://en.wikipedia.org/wiki/Ecliptic",
-          "normalized_url": "https://en.wikipedia.org/wiki/Ecliptic",
-          "title": "The Ecliptic Plane: Apparent Solar Path and Zodiacal Geometry",
-          "topic": "Cultural Astronomy",
-          "source_domain": "en.wikipedia.org",
+          "url": "https://www.planetary.org/night-sky",
+          "normalized_url": "https://www.planetary.org/night-sky",
+          "title": "The Planetary Society: Night Sky Guide for Backyard Observers",
+          "topic": "Skywatching",
+          "source_domain": "planetary.org",
           "source_type": "authority",
-          "editors_note": "The ecliptic defines the apparent annual path of the Sun against the background stars and serves as the geometric backbone for both celestial coordinate systems and classical calendar lore. Reading the foundational geometry clarifies how orbital inclination, seasons, and ancient skykeeping traditions grew from the same shared sky. Placed within today's Cultural Astronomy reading thread, this piece rewards unhurried attention by connecting observational details with broader reflective context, offering readers.",
+          "editors_note": "Curated by planetary scientists and public science communicators, this observing hub highlights notable sky events, binocular targets, and naked-eye planetary appearances throughout the year. It encourages slower, more observant evenings outdoors by connecting backyard stargazing directly to active missions exploring our neighboring worlds. Chosen for readers exploring Skywatching, the article brings patient clarity to subtle themes and pairs naturally with today's reference guides for anyone building a personal reading notebook.",
           "word_count": 70
         },
         {
@@ -2598,12 +2643,23 @@
           "source_type": "inbox",
           "editors_note": "Quick is the word everyone reaches for with the Gemini woman, and this portrait accepts it, then asks what the quickness is for. It traces her curiosity through friendship, work, and love, showing the warmth that steadies her restlessness and the honesty she expects in return. A lively, affectionate study of a mind that treats conversation as a form of care.",
           "word_count": 61
+        },
+        {
+          "position": 14,
+          "url": "https://en.wikipedia.org/wiki/Ecliptic",
+          "normalized_url": "https://en.wikipedia.org/wiki/Ecliptic",
+          "title": "The Ecliptic Plane: Apparent Solar Path and Zodiacal Geometry",
+          "topic": "Cultural Astronomy",
+          "source_domain": "en.wikipedia.org",
+          "source_type": "authority",
+          "editors_note": "The ecliptic defines the apparent annual path of the Sun against the background stars and serves as the geometric backbone for both celestial coordinate systems and classical calendar lore. Reading the foundational geometry clarifies how orbital inclination, seasons, and ancient skykeeping traditions grew from the same shared sky. Placed within today's Cultural Astronomy reading thread, this piece rewards unhurried attention by connecting observational details with broader reflective context, offering readers.",
+          "word_count": 70
         }
       ],
       "revisit_items": [],
-      "total_words": 955,
-      "content_hash": "85d822215b987c9f",
-      "updated_at": "2026-12-08T12:50:35Z"
+      "total_words": 1022,
+      "content_hash": "255583a48130c1e3",
+      "updated_at": "2026-12-08T13:12:35Z"
     },
     "2026-12-04": {
       "date": "2026-12-04",
@@ -3083,6 +3139,15 @@
           "first_seen": "2026-11-29"
         },
         {
+          "url": "https://dearzodiac.blogspot.com/2026/11/leo-horoscope-2027-year-of-bold-moves.html",
+          "normalized_url": "https://dearzodiac.blogspot.com/2026/11/leo-horoscope-2027-year-of-bold-moves.html",
+          "title": "Leo Horoscope 2027: A Year of Bold Moves and Bright Stages",
+          "topic": "Astrology",
+          "source_domain": "dearzodiac.blogspot.com",
+          "editors_note": "This Leo forecast treats 2027 as a year that rewards visibility: bold professional moves, creative risks taken in public, and stages both literal and figurative. It maps where the sign's confidence will be tested, where applause is likely to follow effort, and why the year's quieter months matter for deciding which spotlight is actually worth stepping into.",
+          "first_seen": "2026-11-29"
+        },
+        {
           "url": "https://earthzodiacwisdom.wordpress.com/2026/11/29/capricorn-horoscope-2027-slow-steady-built-to-win",
           "normalized_url": "https://earthzodiacwisdom.wordpress.com/2026/11/29/capricorn-horoscope-2027-slow-steady-built-to-win",
           "title": "Capricorn Horoscope 2027: Slow, Steady, Built to Win",
@@ -3090,20 +3155,11 @@
           "source_domain": "earthzodiacwisdom.wordpress.com",
           "editors_note": "This annual forecast for Capricorn reads 2027 as a year of patient construction, where slow groundwork in the early months compounds into visible achievement by year's end. It follows the sign through career timing, financial discipline, and the quieter work of relationships, arguing that Capricorn's instinct for the long game is precisely what the coming seasons reward most.",
           "first_seen": "2026-11-29"
-        },
-        {
-          "url": "https://jiosmancy.tistory.com/5",
-          "normalized_url": "https://jiosmancy.tistory.com/5",
-          "title": "Sagittarius Horoscope 2027: Wider Horizons, Honest Fire",
-          "topic": "Astrology",
-          "source_domain": "jiosmancy.tistory.com",
-          "editors_note": "This Sagittarius forecast frames 2027 as a year of expansion with a conscience: wider travel, bigger questions, and fire tempered by honesty. It traces the sign's appetite for distance and meaning through career chances, study, and love, asking what happens when the archer's restlessness is given a direction worthy of it rather than another departure for its own sake.",
-          "first_seen": "2026-11-29"
         }
       ],
-      "total_words": 962,
-      "content_hash": "37cc14839622cae1",
-      "updated_at": "2026-12-08T12:50:41Z"
+      "total_words": 964,
+      "content_hash": "5ddb1e40ea4b85ea",
+      "updated_at": "2026-12-08T13:12:37Z"
     }
   },
   "verified_cache": {
@@ -3146,7 +3202,7 @@
     "https://dashing-magnolia-13grhdx.mystrikingly.com/blog/understanding-an-aquarius-woman-brilliant-independent-unpredictable": "ok",
     "https://writeupcafe.com/understanding-a-capricorn-man-ambition-with-a-soft-center": "ok",
     "https://buttondown.com/jiosmancy/archive/pisces-horoscope-2027-dream-big-act-small-trust/": "dropped:meta_robots_noindex",
-    "https://dearzodiac.blogspot.com/2026/11/leo-horoscope-2027-year-of-bold-moves.html": "dropped:http_status_429",
+    "https://dearzodiac.blogspot.com/2026/11/leo-horoscope-2027-year-of-bold-moves.html": "ok",
     "https://water-zodiac-daily.tumblr.com/post/834584602633011200/waning-gibbous-november-29-virgo-tidy-one": "dropped:http_error:RemoteProtocolError",
     "https://jiosmancy.tumblr.com/post/834584779431231488/waning-gibbous-november-29-a-quiet-night-for": "dropped:http_error:RemoteProtocolError",
     "https://rentry.co/pb79tyrv": "dropped:meta_robots_noindex",
@@ -3193,7 +3249,7 @@
     "https://writeupcafe.com/the-libra-man-charm-balance-and-a-quiet-resolve": "ok",
     "https://dashing-magnolia-13grhdx.mystrikingly.com/blog/the-aries-man-fire-focus-and-a-faithful-heart": "ok",
     "https://jiosmancy.wixsite.com/capricorn-horoscope/post/the-gemini-woman-quick-mind-warm-heart": "ok",
-    "https://dearzodiac.blogspot.com/2026/12/leo-horoscope-2027-bright-stage-bigger.html": "dropped:http_status_429",
+    "https://dearzodiac.blogspot.com/2026/12/leo-horoscope-2027-bright-stage-bigger.html": "ok",
     "https://buttondown.com/jiosmancy/archive/december-3-star-notes-three-signs-to-watch-this/": "dropped:meta_robots_noindex",
     "https://wind-zodiac-guide.blogspot.com/2026/12/aquarius-horoscope-2027-fresh-ideas.html": "ok",
     "https://the-earth-signs.blogspot.com/2026/12/taurus-horoscope-2027-roots-deep.html": "ok",
@@ -3241,5 +3297,5 @@
     "https://dearzodiac.blogspot.com/2026/12/aries-horoscope-2027-courage-leads-way.html": "dropped:http_status_429",
     "https://rentry.co/p4wucbmr": "dropped:meta_robots_noindex"
   },
-  "last_build_utc": "2026-12-08T12:50:42Z"
+  "last_build_utc": "2026-12-08T13:12:38Z"
 }
