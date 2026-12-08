@@ -1065,6 +1065,13 @@ def render_page_shell(
         ld_json = json.dumps(json_ld, ensure_ascii=False, indent=2)
         ld_block = f'\n  <script type="application/ld+json">\n{ld_json}\n  </script>'
 
+    gsc_token = str(site.get("google_site_verification", "")).strip()
+    gsc_block = (
+        f'\n  <meta name="google-site-verification" content="{html.escape(gsc_token)}">'
+        if gsc_token
+        else ""
+    )
+
     def nav_cls(key: str) -> str:
         return ' class="active"' if active_nav == key else ""
 
@@ -1072,7 +1079,7 @@ def render_page_shell(
 <html lang="{lang}">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1">{gsc_block}
   <title>{html.escape(title)}</title>
   <meta name="description" content="{html.escape(description)}">
   <link rel="canonical" href="{html.escape(canonical_url)}">
