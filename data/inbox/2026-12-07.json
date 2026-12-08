@@ -2,61 +2,121 @@
   {
     "url": "https://science.nasa.gov/universe/stars/",
     "title": "How Stars Are Born, Shine, and Evolve Across Cosmic Time",
-    "topic": "Astronomy",
-    "summary": "From dense molecular clouds to luminous giants and quiet remnants, stellar life cycles shape the chemistry of galaxies and the night sky above us. This primer walks through star formation, nuclear fusion, and the long arcs of evolution that give every seasonal constellation its unmistakable color and light."
+    "summary": "From dense molecular clouds to luminous giants and quiet remnants, stellar life cycles shape the chemistry of galaxies and the night sky above us. This primer walks through star formation, nuclear fusion, and the long arcs of evolution that give every seasonal constellation its unmistakable color and light.",
+    "topic": "Astronomy"
   },
   {
     "url": "https://science.nasa.gov/exoplanets/",
     "title": "Exploring Distant Exoplanets Beyond Our Solar System",
-    "topic": "Space Science",
-    "summary": "Astronomers have cataloged thousands of planets orbiting distant stars, revealing scorching gas giants, dense rocky worlds, and temperate candidates across the Milky Way. This overview explains how space observatories detect subtle dips in starlight and decode faint planetary atmospheres across vast interstellar distances."
+    "summary": "Astronomers have cataloged thousands of planets orbiting distant stars, revealing scorching gas giants, dense rocky worlds, and temperate candidates across the Milky Way. This overview explains how space observatories detect subtle dips in starlight and decode faint planetary atmospheres across vast interstellar distances.",
+    "topic": "Space Science"
   },
   {
     "url": "https://www.timeanddate.com/astronomy/equinox-not-equal.html",
     "title": "Why Day and Night Are Not Exactly Equal on the Equinox",
-    "topic": "Seasonal Cycles",
-    "summary": "Although equinox translates to equal night, atmospheric refraction and the apparent width of the Sun's disk gently extend daylight past twelve hours. This clear explanation unpacks the subtle optics behind sunrise, sunset, and the true date of equilux for observers across different latitudes."
+    "summary": "Although equinox translates to equal night, atmospheric refraction and the apparent width of the Sun's disk gently extend daylight past twelve hours. This clear explanation unpacks the subtle optics behind sunrise, sunset, and the true date of equilux for observers across different latitudes.",
+    "topic": "Seasonal Cycles"
   },
   {
     "url": "https://www.timeanddate.com/astronomy/moon/super-full-moon.html",
     "title": "What Makes a Supermoon Appear Brighter at Perigee?",
-    "topic": "Lunar Cycles",
-    "summary": "Because the Moon traces an elliptical orbit around Earth, some full moons coincide closely with perigee—its nearest orbital approach. Here is a grounded look at how shifting orbital distance alters lunar brightness, apparent size, and coastal tidal ranges without slipping into sensationalized headlines."
+    "summary": "Because the Moon traces an elliptical orbit around Earth, some full moons coincide closely with perigee—its nearest orbital approach. Here is a grounded look at how shifting orbital distance alters lunar brightness, apparent size, and coastal tidal ranges without slipping into sensationalized headlines.",
+    "topic": "Lunar Cycles"
   },
   {
     "url": "https://science.nasa.gov/universe/galaxies/",
     "title": "Galaxies: Spiral Arms, Cosmic Webs, and Island Universes",
-    "topic": "Deep Sky",
-    "summary": "Billions of galaxies drift across the observable cosmos in spirals, ellipses, and irregular clusters bound together by gravity and dark matter. This accessible guide introduces how astronomers classify galactic shapes and trace the slow collisions that reshape starlight over hundreds of millions of years."
+    "summary": "Billions of galaxies drift across the observable cosmos in spirals, ellipses, and irregular clusters bound together by gravity and dark matter. This accessible guide introduces how astronomers classify galactic shapes and trace the slow collisions that reshape starlight over hundreds of millions of years.",
+    "topic": "Deep Sky"
   },
   {
     "url": "https://science.nasa.gov/solar-system/comets/",
     "title": "Comets: Icy Wanderers From the Outer Reaches of the Solar System",
-    "topic": "Planetary Science",
-    "summary": "Frozen leftovers from the earliest chapter of our solar system, comets awaken with glowing comas and sweeping dust tails whenever their elongated paths swing near the Sun. This reference explores their origins in the Kuiper Belt and Oort Cloud alongside humanity's long fascination with unexpected sky visitors."
+    "summary": "Frozen leftovers from the earliest chapter of our solar system, comets awaken with glowing comas and sweeping dust tails whenever their elongated paths swing near the Sun. This reference explores their origins in the Kuiper Belt and Oort Cloud alongside humanity's long fascination with unexpected sky visitors.",
+    "topic": "Planetary Science"
   },
   {
     "url": "https://science.nasa.gov/solar-system/meteors-meteorites/",
     "title": "Meteor Showers, Cosmic Dust, and Brief Streaks Across Dark Skies",
-    "topic": "Skywatching",
-    "summary": "Each year Earth crosses trails of debris shed by ancient comets and asteroids, turning fragile grains of dust into fleeting ribbons of light high in the upper atmosphere. Learn how radiant points guide evening skywatchers and why pre-dawn hours consistently offer the clearest viewing windows."
+    "summary": "Each year Earth crosses trails of debris shed by ancient comets and asteroids, turning fragile grains of dust into fleeting ribbons of light high in the upper atmosphere. Learn how radiant points guide evening skywatchers and why pre-dawn hours consistently offer the clearest viewing windows.",
+    "topic": "Skywatching"
   },
   {
     "url": "https://www.timeanddate.com/calendar/winter-solstice.html",
     "title": "The December Solstice: Shortest Day and Turning of the Light",
-    "topic": "Seasonal Cycles",
-    "summary": "Marking the Sun's southernmost declination each December, the solstice brings the shortest daylight in the Northern Hemisphere and the height of summer in the Southern Hemisphere. This seasonal almanac explains the orbital geometry behind the turning of the year and its place in global winter traditions."
+    "summary": "Marking the Sun's southernmost declination each December, the solstice brings the shortest daylight in the Northern Hemisphere and the height of summer in the Southern Hemisphere. This seasonal almanac explains the orbital geometry behind the turning of the year and its place in global winter traditions.",
+    "topic": "Seasonal Cycles"
   },
   {
     "url": "https://www.timeanddate.com/astronomy/sights-to-see.html",
     "title": "Seasonal Highlights: Visible Planets, Conjunctions, and Sky Alignments",
-    "topic": "Observing Notes",
-    "summary": "You do not need an observatory dome to follow bright planetary pairings, slender crescent moon encounters, and seasonal constellations. This regularly updated sky calendar gathers accessible naked-eye sights so readers can step outside at dusk with a calm, reliable sense of where to look."
+    "summary": "You do not need an observatory dome to follow bright planetary pairings, slender crescent moon encounters, and seasonal constellations. This regularly updated sky calendar gathers accessible naked-eye sights so readers can step outside at dusk with a calm, reliable sense of where to look.",
+    "topic": "Observing Notes"
   },
   {
     "url": "https://science.nasa.gov/sun/",
     "title": "Living With a Dynamic Star: Solar Cycles, Flares, and Auroras",
-    "topic": "Astronomy",
-    "summary": "The Sun follows an eleven-year magnetic rhythm that modulates sunspots, solar wind streams, and luminous auroras shimmering over high-latitude horizons. NASA's solar portal explains how space weather links our quiet daily daylight to energetic magnetic processes unfolding millions of kilometers away."
+    "summary": "The Sun follows an eleven-year magnetic rhythm that modulates sunspots, solar wind streams, and luminous auroras shimmering over high-latitude horizons. NASA's solar portal explains how space weather links our quiet daily daylight to energetic magnetic processes unfolding millions of kilometers away.",
+    "topic": "Astronomy"
+  },
+  {
+    "url": "https://water-zodiac-daily.tumblr.com/post/835310075796144128/waning-crescent-december-7-cancer-home-is-where",
+    "title": "Waning Crescent, December 7: Cancer, Home Is Where the Power Is",
+    "summary": "A brief waning-crescent note for Cancer, this piece reframes home not as retreat but as the seat of the sign's real power. It links the December moon's retreat to tending one's base, protecting energy, and preparing the ground from which 2027's larger ambitions will grow. Intimate and steady, it suits readers who do their bravest work behind their own front door.",
+    "topic": "Lunar Cycles"
+  },
+  {
+    "url": "https://wind-zodiac-guide.blogspot.com/2026/12/aquarius-horoscope-2027-fresh-thinking.html",
+    "title": "Aquarius Horoscope 2027: Fresh Thinking, Brighter Days Ahead",
+    "summary": "This Aquarius forecast for 2027 follows fresh thinking as it turns practical, tracing where the sign's experiments in work, friendship, and money begin to compound. It marks the seasons when community carries the plan and the quieter months when solitude does. Optimistic but specific, it is written for readers who like their future with dates, trade-offs, and room to improvise.",
+    "topic": "Astrology"
+  },
+  {
+    "url": "https://magical-verdict-885.notion.site/Leo-Horoscope-2027-Big-Heart-Bolder-Year-42fc8368153f8026a90bd0cbaddb3650",
+    "title": "Leo Horoscope 2027: Big Heart, Bolder Year",
+    "summary": "A Leo forecast that takes the sign's generosity as its engine, this reading of 2027 follows the big heart into bolder territory: creative gambles, visible work, and love that refuses to stay small. It notes where applause helps and where it misleads, season by season. Warm, direct, and specific, it suits readers planning a year that asks more of their courage.",
+    "topic": "Astrology"
+  },
+  {
+    "url": "https://jiosmancy.tumblr.com/post/835309684153008128/waning-crescent-december-7-gemini-curiosity",
+    "title": "Waning Crescent, December 7: Gemini, Curiosity Opens a New Door",
+    "summary": "Timed to December's waning crescent, this short Gemini note treats curiosity as a door rather than a distraction, following one question toward the year it opens into. It connects the moon's last light to finishing old inquiries and choosing which new one deserves 2027. Light on its feet and quietly pointed, it is a brief read for restless, bright minds.",
+    "topic": "Lunar Cycles"
+  },
+  {
+    "url": "https://dearzodiac.blogspot.com/2026/12/aries-horoscope-2027-courage-leads-way.html",
+    "title": "Aries Horoscope 2027: Courage Leads the Way Forward",
+    "summary": "Courage is the through-line of this Aries forecast for 2027, which follows the sign's first impulses as they mature into strategy across the year. It charts where speed wins in career and money, and where love asks the ram to slow down and stay. Frank and energising, it will appeal to readers who would rather begin imperfectly than wait for certainty.",
+    "topic": "Astrology"
+  },
+  {
+    "url": "https://earthzodiacwisdom.wordpress.com/2026/12/07/taurus-horoscope-2027-slow-growth-lasting-rewards/",
+    "title": "Taurus Horoscope 2027: Slow Growth, Lasting Rewards",
+    "summary": "Taurus's 2027 outlook is a study in compounding, tracing how small, kept promises in money, work, and love accumulate into something difficult to shake. It moves season by season through the sign's patience and its occasional stubbornness, marking where each serves. Grounded and reassuring, it is a forecast for readers who measure a good year in what remains standing afterwards.",
+    "topic": "Astrology"
+  },
+  {
+    "url": "https://telegra.ph/Aries-Horoscope-2027-Bold-Heart-Bright-Future-12-07",
+    "title": "Aries Horoscope 2027: Bold Heart, Bright Future",
+    "summary": "A companion reading of Aries in 2027, this forecast leans into the sign's boldness and asks what it is for, following brave beginnings through the year's tests of stamina and tact. It considers love, vocation, and money with an emphasis on timing rather than temperament alone. Direct and warm, it suits readers who start first and refine the plan in motion.",
+    "topic": "Astrology"
+  },
+  {
+    "url": "https://dashing-magnolia-13grhdx.mystrikingly.com/blog/the-gemini-woman-bright-mind-warm-heart",
+    "title": "The Gemini Woman: Bright Mind, Warm Heart",
+    "summary": "This portrait of the Gemini woman follows her quicksilver mind into the warmth it is often said to lack, tracing how curiosity becomes care in her closest bonds. It explores her need for conversation, her changing pace of affection, and the honesty that keeps her near. A lively, sympathetic study of an air sign whose depth arrives disguised as lightness.",
+    "topic": "Zodiac"
+  },
+  {
+    "url": "https://rentry.co/p4wucbmr",
+    "title": "The Aries Man in Love: Bold, Honest, and All In",
+    "summary": "In love, the Aries man does not do things by halves, and this essay examines what his wholeheartedness gives and what it demands. It traces his directness, his impatience with games, and the loyalty that steadies his fire once he has chosen. An engaging profile for readers drawn to candour, and for partners learning to meet intensity without flinching.",
+    "topic": "Zodiac"
+  },
+  {
+    "url": "https://jiosmancy.mataroa.blog/blog/the-libra-man-grace-charm-and-true-partnership/",
+    "title": "The Libra Man: Grace, Charm, and True Partnership",
+    "summary": "Charm is the Libra man's calling card, and this study looks for the partner underneath it, examining how his instinct for harmony shapes love, work, and friendship. It considers his indecision, his fairness, and the commitment he makes once the scales settle. An even-handed portrait of an air sign for whom partnership is not a preference but a native language.",
+    "topic": "Zodiac"
   }
 ]
