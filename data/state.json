@@ -2085,6 +2085,22 @@
       "impressions": 1,
       "revisit_count": 0,
       "last_revisit": null
+    },
+    "https://libra-horoscope-2027.mywebselfsite.net/blog/nouvel-article": {
+      "url": "https://libra-horoscope-2027.mywebselfsite.net/blog/nouvel-article",
+      "title": "Waxing Crescent, December 10: Pause, Breathe, Begin Again",
+      "topic": "Lunar Cycles",
+      "source_domain": "libra-horoscope-2027.mywebselfsite.net",
+      "editors_note": "Tonight's waxing crescent asks for a slower kind of beginning. This short reflection follows the Moon's first bright sliver after the new moon and treats it as a cue to rest, sort one honest intention from the noise, and let small plans gather light before they are asked to grow, closing with a quiet ritual for the evening sky.",
+      "source_type": "inbox",
+      "first_seen": "2026-12-10",
+      "featured_dates": [
+        "2026-12-10"
+      ],
+      "revisit_dates": [],
+      "impressions": 1,
+      "revisit_count": 0,
+      "last_revisit": null
     }
   },
   "issues": {
@@ -4260,14 +4276,14 @@
         },
         {
           "position": 14,
-          "url": "https://www.timeanddate.com/astronomy/night/",
-          "normalized_url": "https://www.timeanddate.com/astronomy/night/",
-          "title": "Interactive Night Sky Map and Local Planet Visibility Reference",
-          "topic": "Skywatching",
-          "source_domain": "timeanddate.com",
-          "source_type": "authority",
-          "editors_note": "Knowing which constellations rise after sunset transforms unfamiliar star names into reliable seasonal companions across the year. This interactive reference helps readers check planetary visibility, twilight stages, and prominent stars from any latitude, bridging quiet reading desk curiosity with real-world evening observation. Our editors included this Skywatching selection for its clear structure and grounded voice, bridging historical curiosity with contemporary reflection so readers walk away with memorable context rather than.",
-          "word_count": 70
+          "url": "https://libra-horoscope-2027.mywebselfsite.net/blog/nouvel-article",
+          "normalized_url": "https://libra-horoscope-2027.mywebselfsite.net/blog/nouvel-article",
+          "title": "Waxing Crescent, December 10: Pause, Breathe, Begin Again",
+          "topic": "Lunar Cycles",
+          "source_domain": "libra-horoscope-2027.mywebselfsite.net",
+          "source_type": "inbox",
+          "editors_note": "Tonight's waxing crescent asks for a slower kind of beginning. This short reflection follows the Moon's first bright sliver after the new moon and treats it as a cue to rest, sort one honest intention from the noise, and let small plans gather light before they are asked to grow, closing with a quiet ritual for the evening sky.",
+          "word_count": 59
         }
       ],
       "revisit_items": [
@@ -4299,9 +4315,9 @@
           "first_seen": "2026-11-30"
         }
       ],
-      "total_words": 1206,
-      "content_hash": "950272f9bf77e724",
-      "updated_at": "2026-12-10T04:26:45Z"
+      "total_words": 1194,
+      "content_hash": "6d895f07d99616dc",
+      "updated_at": "2026-12-10T04:38:04Z"
     }
   },
   "verified_cache": {
@@ -4460,7 +4476,8 @@
     "https://air-signs-forecast.tumblr.com/post/835581593389285376/dating-a-libra-man-charm-patience-and-an-open": "ok",
     "https://fire-signs-daily.tumblr.com/post/835581946355646464/the-leo-woman-warm-heart-loyal-spirit": "ok",
     "https://www.postype.com/@jiosmancy/post/23829825": "ok",
-    "https://jiosmancy.gitbook.io/jiosmancy-docs/documentation/pisces-horoscope-2027-gentle-dreams-bigger-tides": "ok"
+    "https://jiosmancy.gitbook.io/jiosmancy-docs/documentation/pisces-horoscope-2027-gentle-dreams-bigger-tides": "ok",
+    "https://libra-horoscope-2027.mywebselfsite.net/blog/nouvel-article": "ok"
   },
-  "last_build_utc": "2026-12-10T04:26:45Z"
+  "last_build_utc": "2026-12-10T04:38:04Z"
 }
